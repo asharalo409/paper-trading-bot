@@ -3,7 +3,7 @@
   "cash": 0.0,
   "qty": 0.018450365037670346,
   "entry_price": 48311.4,
-  "last_signal": "UP",
+  "last_signal": "DOWN",
   "day": "2026-12-31",
   "day_start_equity": 936.2102677779724,
   "halted_today": false,
@@ -1296,10 +1296,15 @@
       "t": "2026-12-31T08:56:11+00:00",
       "equity": 941.34,
       "price": 51020.2
+    },
+    {
+      "t": "2026-12-31T16:57:13+00:00",
+      "equity": 906.67,
+      "price": 49141.2
     }
   ],
-  "last_run": "2026-12-31T08:56:11+00:00",
-  "last_price": 51020.2,
+  "last_run": "2026-12-31T16:57:13+00:00",
+  "last_price": 49141.2,
   "note": "PAPER TRADING - fake money",
-  "equity": 941.34
+  "equity": 906.67
 }
