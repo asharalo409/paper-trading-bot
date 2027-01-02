@@ -1,11 +1,11 @@
 {
   "start_cash": 1000.0,
-  "cash": 0.0,
-  "qty": 0.018450365037670346,
-  "entry_price": 48311.4,
+  "cash": 870.8215309047434,
+  "qty": 0.0,
+  "entry_price": null,
   "last_signal": "DOWN",
-  "day": "2027-01-01",
-  "day_start_equity": 909.8779067962093,
+  "day": "2027-01-02",
+  "day_start_equity": 873.0915689841022,
   "halted_today": false,
   "trades": [
     {
@@ -59,6 +59,14 @@
       "price": 48311.4,
       "qty": 0.018450365037670346,
       "reason": "SMA bullish cross"
+    },
+    {
+      "time": "2027-01-02T00:14:37+00:00",
+      "side": "SELL",
+      "price": 47321.1,
+      "qty": 0.018450365037670346,
+      "pnl": -20.54,
+      "reason": "stop-loss"
     }
   ],
   "equity_history": [
@@ -1321,10 +1329,15 @@
       "t": "2027-01-01T18:44:49+00:00",
       "equity": 905.1,
       "price": 49055.7
+    },
+    {
+      "t": "2027-01-02T00:14:37+00:00",
+      "equity": 870.82,
+      "price": 47321.1
     }
   ],
-  "last_run": "2027-01-01T18:44:49+00:00",
-  "last_price": 49055.7,
+  "last_run": "2027-01-02T00:14:37+00:00",
+  "last_price": 47321.1,
   "note": "PAPER TRADING - fake money",
-  "equity": 905.1
+  "equity": 870.82
 }
